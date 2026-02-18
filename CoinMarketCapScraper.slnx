@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CoinMarketCapScraper.API/CoinMarketCapScraper.API.csproj" />
+  <Project Path="CoinMarketCapScraper.Application/CoinMarketCapScraper.Application.csproj" />
+  <Project Path="CoinMarketCapScraper.Infrastructure/CoinMarketCapScraper.Infrastructure.csproj" />
+  <Project Path="CoinMarketCapScraper.UnitTests/CoinMarketCapScraper.UnitTests.csproj" />
+</Solution>
